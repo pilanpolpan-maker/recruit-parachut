@@ -1,0 +1,40 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "rpar"
+version = "1.0.0"
+displayName = "Recruits Parachute"
+description = "Recruits open a Create Clothes parachute (createclothes:parachute, any slot) when they fall more than about 10 blocks."
+
+[[mixins]]
+config = "rpar.mixins.json"
+
+[[dependencies.rpar]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.rpar]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.rpar]]
+modId = "recruits"
+type = "required"
+versionRange = "[1.15.2,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.rpar]]
+modId = "createclothes"
+type = "required"
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"
